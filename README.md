@@ -10,4 +10,4 @@
 - **How to run:** Open Lab2_Canteen_LastName.ipynb in Google Colab and run all cells
 - **Finding:** Sandwich had the most leftovers (48) and Friday had far more waste (128) than Monday (42).
 - **Limits:** Only 2 days in 1 week, so patterns may not hold.
-- **AI use:** I used AI tools to write this readme file.
+- **AI use:** I used Claude to write this readme file.
