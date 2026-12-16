@@ -21,4 +21,4 @@ More labs will be added as the semester goes on.
 
 ## AI-use note
 
-I used AI tools for learning and for drafting my reflection answers, and I declare this in my lab submissions, following the class AI-use policy.
+I used AI tools to write this readme file.
