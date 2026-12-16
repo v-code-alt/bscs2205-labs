@@ -1,24 +1,13 @@
-# BSCS 2205L – Introduction to Data Science (Laboratory)
+# BSCS 2205L Labs
+**Name:** Joellen Villaflores | **Section:** BSCS 2-A
 
-This repository contains my laboratory work for **BSCS 2205L: Introduction to Data Science** at the University of Perpetual Help System DALTA – Molino, College of Computer Studies (Second Semester, SY 2026–2027).
+## Lab 1: My Screen Time This Week
+- Notebook: Lab1_LastName.ipynb
 
-**Name:** Joellen Villaflores
-
-## Labs
-
-| Week | Activity | File |
-| --- | --- | --- |
-| 1 | My First Data Notebook: analyzing my screen time for one week | [Lab1_Villaflores.ipynb](Lab1_Villaflores.ipynb) |
-
-More labs will be added as the semester goes on.
-
-## Tools used
-
-- Python
-- pandas
-- Google Colab
-- GitHub
-
-## AI-use note
-
-I used AI tools to write this readme file.
+## Lab 2: Canteen Food Waste
+- **Question:** Which canteen items and days have the highest food waste?
+- **Data:** Sample canteen data from class (10 rows, Monday and Friday)
+- **How to run:** Open Lab2_Canteen_LastName.ipynb in Google Colab and run all cells
+- **Finding:** Sandwich had the most leftovers (48) and Friday had far more waste (128) than Monday (42).
+- **Limits:** Only 2 days in 1 week, so patterns may not hold.
+- **AI use:** I used AI tools to write this readme file.
