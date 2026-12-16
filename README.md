@@ -11,3 +11,5 @@
 - **Finding:** Sandwich had the most leftovers (48) and Friday had far more waste (128) than Monday (42).
 - **Limits:** Only 2 days in 1 week, so patterns may not hold.
 - **AI use:** I used Claude to write this readme file.
+
+<img width="1310" height="890" alt="image" src="https://github.com/user-attachments/assets/9b794581-c418-4067-a63a-2a869d78c121" />
