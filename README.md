@@ -18,4 +18,4 @@
 - **Notebook:** Lab3_Villaflores.ipynb
 - **Practiced:** Variables and conditions, loops, lists and dictionaries, reading and writing CSV files, and debugging a buggy function by testing it against known answers.
 - **How to run:** Open the notebook in Google Colab and click Runtime → Run all.
-- **AI use:** (match your AI-use declaration in the portal)
+- **AI use:** Used claude to relearn some python code and rewrite this readme.
