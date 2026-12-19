@@ -14,3 +14,8 @@
 
 <img width="1107" height="290" alt="image" src="https://github.com/user-attachments/assets/d8db1321-32a5-440f-ae3e-4bb00263947d" />
 
+## Lab 3: Python Data Drills
+- **Notebook:** Lab3_Villaflores.ipynb
+- **Practiced:** Variables and conditions, loops, lists and dictionaries, reading and writing CSV files, and debugging a buggy function by testing it against known answers.
+- **How to run:** Open the notebook in Google Colab and click Runtime → Run all.
+- **AI use:** (match your AI-use declaration in the portal)
